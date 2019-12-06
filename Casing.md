@@ -1,5 +1,3 @@
-#### Casing
-
 If the input is in a different convention than `:snake`, you should specify that.
  
  You can do it in two ways: 
